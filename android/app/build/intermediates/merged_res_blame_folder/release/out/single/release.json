@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.myapp-main-29:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-hdpi_ic_launcher.jpeg.flat",
+        "source": "com.myapp-main-29:/mipmap-hdpi/ic_launcher.jpeg"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-xxhdpi_node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png.flat",
+        "source": "com.myapp-react-23:/drawable-xxhdpi/node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.myapp-main-29:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-xhdpi_node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png.flat",
+        "source": "com.myapp-react-23:/drawable-xhdpi/node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.myapp-main-29:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-xxxhdpi_ic_launcher.jpeg.flat",
+        "source": "com.myapp-main-29:/mipmap-xxxhdpi/ic_launcher.jpeg"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_src_assets_images_userprofile.jpg.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/src_assets_images_userprofile.jpg"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-xxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.myapp-react-23:/drawable-xxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.myapp-main-29:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-mdpi_ic_launcher.jpeg.flat",
+        "source": "com.myapp-main-29:/mipmap-mdpi/ic_launcher.jpeg"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.myapp-main-29:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.myapp-main-29:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-xxxhdpi_node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png.flat",
+        "source": "com.myapp-react-23:/drawable-xxxhdpi/node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-xxhdpi_ic_launcher.jpeg.flat",
+        "source": "com.myapp-main-29:/mipmap-xxhdpi/ic_launcher.jpeg"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_src_assets_images_profile.png.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/src_assets_images_profile.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_src_assets_images_background.webp.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/src_assets_images_background.webp"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-xxxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.myapp-react-23:/drawable-xxxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-xhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.myapp-react-23:/drawable-xhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-hdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.myapp-react-23:/drawable-hdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-hdpi_node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png.flat",
+        "source": "com.myapp-react-23:/drawable-hdpi/node_modules_reactnavigation_drawer_src_views_assets_toggledrawericon.png"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/mipmap-xhdpi_ic_launcher.jpeg.flat",
+        "source": "com.myapp-main-29:/mipmap-xhdpi/ic_launcher.jpeg"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_src_assets_images_splash.webp.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/src_assets_images_splash.webp"
+    },
+    {
+        "merged": "com.myapp-merged_res-28:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backiconmask.png.flat",
+        "source": "com.myapp-react-23:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backiconmask.png"
+    }
+]
